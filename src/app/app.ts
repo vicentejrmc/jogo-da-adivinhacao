@@ -1,4 +1,4 @@
-import { Component, OnInit, signal } from '@angular/core';
+import { Component, OnInit } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 
 @Component({
@@ -26,7 +26,8 @@ export class App implements OnInit {
 
     else if(this.numeroDigitado > this.numeroSecreto)
       this.dicaNumeroMenorQue = this.numeroDigitado;
-     
+
+
     else
       this.jogoEstaFinalizado = true;
   };
@@ -48,7 +49,7 @@ export class App implements OnInit {
 
     console.log(numeroSecreto);
 
-    return numeroSecreto; 
+    return numeroSecreto;
   }
 
 }
